@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fila Inteligente - Sucre</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <img src="/images/logo.png" alt="Logo FILASmart">
+            <h1>FILASmart</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sucursales.html">Sucursales</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="acerca.html">Acerca de</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-background">
+            <img src="fondo.jpg" alt="Fila Sucre" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Bienvenido a <span class="highlight">Fila Cero</span>
+            </h1>
+            <p class="hero-subtitle">
+                Evita filas largas en Sucre. Revisa en tiempo real la cantidad de personas en cada sucursal y elige la
+                más conveniente.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#sucursales" class="btn-primary">Ver Sucursales</a>
+                <a href="#info" class="btn-secondary">¿Cómo funciona?</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section" id="sucursales">
+        <div class="stats-container">
+            <div class="stat-item">
+                <div class="stat-icon">🏦</div>
+                <h3 id="central-count">0</h3>
+                <p>Sucursal Central</p>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon">🏢</div>
+                <h3 id="campesino-count">0</h3>
+                <p>Sucursal Mercado Campesino</p>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon">📍</div>
+                <h3 id="charcas-count">0</h3>
+                <p>Sucursal Villa Charcas</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="info">
+        <div class="section-header">
+            <h2>¿Cómo funciona?</h2>
+            <p>Nuestro sistema usa cámaras e inteligencia artificial para contar cuántas personas esperan en cada fila.
+            </p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📷</div>
+                <h3>Monitoreo con Cámaras</h3>
+                <p>Detectamos automáticamente el número de personas en cada sucursal.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Datos en Tiempo Real</h3>
+                <p>Consulta desde tu celular antes de ir y elige la sucursal menos congestionada.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⏱</div>
+                <h3>Ahorro de Tiempo</h3>
+                <p>Evita filas largas y organiza mejor tu visita.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
